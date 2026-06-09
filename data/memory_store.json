@@ -1,0 +1,480 @@
+[
+  {
+    "email_id": "18623c29-8694-4597-aba1-9161d3a421ec",
+    "fingerprint": "6dd558ab2bea3bf4d7a58d44bed004c2",
+    "subject": "Support request",
+    "sender": "test@example.com",
+    "body_snippet": "I cannot log into my account. Please help.",
+    "priority": "normal",
+    "category": "support",
+    "intent": "request",
+    "routing_action": "assign_support",
+    "keywords": [
+      "request",
+      "please",
+      "help"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "c34726da-c04b-41c6-b375-aa9721ed8b68",
+    "fingerprint": "354420e31d6d2aeb0e90fc62f1c66408",
+    "subject": "Win a gift card now!",
+    "sender": "test@example.com",
+    "body_snippet": "Click here to claim your prize. Unsubscribe from our mailing list.",
+    "priority": "low",
+    "category": "spam",
+    "intent": "info",
+    "routing_action": "mark_spam",
+    "keywords": [
+      "click here",
+      "unsubscribe",
+      "gift card",
+      "prize"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "447b161c-a275-4df8-85bf-2810a195a366",
+    "fingerprint": "82db30e7cadc407214788a1a04e5ee12",
+    "subject": "URGENT: Production is down",
+    "sender": "test@example.com",
+    "body_snippet": "All production systems are failing immediately. Critical outage.",
+    "priority": "urgent",
+    "category": "other",
+    "intent": "info",
+    "routing_action": "escalate",
+    "keywords": [
+      "urgent",
+      "immediately",
+      "down",
+      "critical",
+      "production",
+      "outage"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "ef0bf8da-1719-4dc0-a384-80f6d673eb33",
+    "fingerprint": "031025c38664a6e4f5776957d914a783",
+    "subject": "Finance query",
+    "sender": "test@example.com",
+    "body_snippet": "Please review the overdue invoice for Q3.",
+    "priority": "high",
+    "category": "finance",
+    "intent": "request",
+    "routing_action": "assign_finance",
+    "keywords": [
+      "invoice",
+      "q3",
+      "please",
+      "overdue"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "2bd1a39d-bae6-4522-b8e8-d0158a9784ba",
+    "fingerprint": "558f265b9ce474dfc18a720c2bc0454a",
+    "subject": "HR application",
+    "sender": "test@example.com",
+    "body_snippet": "I am applying for the senior engineer role.",
+    "priority": "normal",
+    "category": "hr",
+    "intent": "request",
+    "routing_action": "assign_hr",
+    "keywords": [
+      "apply",
+      "application"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "a2c82a7e-15bb-45be-808c-e0c65fbebc3a",
+    "fingerprint": "6dd558ab2bea3bf4d7a58d44bed004c2",
+    "subject": "Support request",
+    "sender": "test@example.com",
+    "body_snippet": "I cannot log into my account. Please help.",
+    "priority": "normal",
+    "category": "support",
+    "intent": "request",
+    "routing_action": "assign_support",
+    "keywords": [
+      "please",
+      "request",
+      "help"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "3211feb2-7f37-41d4-b1f9-7b60e76962f7",
+    "fingerprint": "354420e31d6d2aeb0e90fc62f1c66408",
+    "subject": "Win a gift card now!",
+    "sender": "test@example.com",
+    "body_snippet": "Click here to claim your prize. Unsubscribe from our mailing list.",
+    "priority": "low",
+    "category": "spam",
+    "intent": "info",
+    "routing_action": "mark_spam",
+    "keywords": [
+      "prize",
+      "click here",
+      "gift card",
+      "unsubscribe"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "3733f6fa-56e3-4eda-a083-92b394e8522e",
+    "fingerprint": "82db30e7cadc407214788a1a04e5ee12",
+    "subject": "URGENT: Production is down",
+    "sender": "test@example.com",
+    "body_snippet": "All production systems are failing immediately. Critical outage.",
+    "priority": "urgent",
+    "category": "other",
+    "intent": "info",
+    "routing_action": "escalate",
+    "keywords": [
+      "urgent",
+      "production",
+      "critical",
+      "down",
+      "immediately",
+      "outage"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "fd3faa81-debe-4fa9-8bbf-b1e3ace75b7a",
+    "fingerprint": "031025c38664a6e4f5776957d914a783",
+    "subject": "Finance query",
+    "sender": "test@example.com",
+    "body_snippet": "Please review the overdue invoice for Q3.",
+    "priority": "high",
+    "category": "finance",
+    "intent": "request",
+    "routing_action": "assign_finance",
+    "keywords": [
+      "overdue",
+      "please",
+      "q3",
+      "invoice"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "5c89fb57-c2ba-4114-8966-189fdbc0b25f",
+    "fingerprint": "558f265b9ce474dfc18a720c2bc0454a",
+    "subject": "HR application",
+    "sender": "test@example.com",
+    "body_snippet": "I am applying for the senior engineer role.",
+    "priority": "normal",
+    "category": "hr",
+    "intent": "request",
+    "routing_action": "assign_hr",
+    "keywords": [
+      "application",
+      "apply"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e001",
+    "fingerprint": "39dfdab7ab314175d64659b0180c8e3e",
+    "subject": "URGENT: Production server is down!",
+    "sender": "ops-team@techcorp.com",
+    "body_snippet": "Our production server has been unresponsive for the past 20 minutes. Customers are unable to access the platform. We need immediate assistance. Error logs show 503 on all endpoints. Please escalate to the on-call engineer immediately.",
+    "priority": "urgent",
+    "category": "other",
+    "intent": "request",
+    "routing_action": "escalate",
+    "keywords": [
+      "need",
+      "please",
+      "production",
+      "immediately",
+      "down",
+      "urgent"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e002",
+    "fingerprint": "b713a45a9cb8be811d2eff01a5dd0428",
+    "subject": "Invoice #INV-2026-441 overdue",
+    "sender": "billing@vendor.com",
+    "body_snippet": "Dear Customer, this is a reminder that Invoice #INV-2026-441 for $4,850.00 is now 30 days overdue. Please process payment at your earliest convenience to avoid service interruption. Contact finance@vendor.com with any questions.",
+    "priority": "high",
+    "category": "finance",
+    "intent": "question",
+    "routing_action": "assign_finance",
+    "keywords": [
+      "payment",
+      "invoice",
+      "overdue",
+      "question"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e003",
+    "fingerprint": "f9f12f65c05cc1212e46a99a4e747477",
+    "subject": "Question about Enterprise pricing",
+    "sender": "john.smith@bigcompany.com",
+    "body_snippet": "Hi, I'm the VP of Engineering at BigCompany. We have around 500 employees and are evaluating your platform for company-wide adoption. Could you send over your Enterprise pricing deck and schedule a demo call this week? We are making a decision by end of month.",
+    "priority": "normal",
+    "category": "sales",
+    "intent": "question",
+    "routing_action": "assign_sales",
+    "keywords": [
+      "could you",
+      "enterprise",
+      "question",
+      "schedule",
+      "demo",
+      "adoption"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e004",
+    "fingerprint": "0c898d7bfba962fca5ebe795d82c0b72",
+    "subject": "My account is locked and I can't login",
+    "sender": "user123@gmail.com",
+    "body_snippet": "I've been locked out of my account since yesterday. I tried the forgot password link but I'm not receiving the reset email. I have an important project deadline in 2 hours. Please help ASAP!",
+    "priority": "high",
+    "category": "support",
+    "intent": "request",
+    "routing_action": "assign_support",
+    "keywords": [
+      "locked",
+      "please",
+      "login",
+      "deadline",
+      "help"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e005",
+    "fingerprint": "3a3f90b38ceae170a9b3d48277455d90",
+    "subject": "Weekly Newsletter: Top 10 Productivity Tips",
+    "sender": "newsletter@productivehq.com",
+    "body_snippet": "Good morning! Here are this week's top productivity tips for remote teams. 1. Use time-blocking. 2. Limit meetings to 30 mins. 3. Use async communication... Click here to read the full article on our blog. Unsubscribe | View in browser.",
+    "priority": "low",
+    "category": "newsletter",
+    "intent": "info",
+    "routing_action": "archive",
+    "keywords": [
+      "tips",
+      "unsubscribe",
+      "view in browser",
+      "newsletter",
+      "click here",
+      "weekly"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e006",
+    "fingerprint": "31abdd3c576e20f217de506774b022e6",
+    "subject": "Application for Senior Software Engineer",
+    "sender": "jane.doe@email.com",
+    "body_snippet": "Dear Hiring Team, I am writing to apply for the Senior Software Engineer position posted on LinkedIn. I have 8 years of experience in Python and distributed systems. Please find my resume attached. I'm available for interviews starting next week.",
+    "priority": "normal",
+    "category": "hr",
+    "intent": "request",
+    "routing_action": "assign_hr",
+    "keywords": [
+      "application",
+      "please",
+      "apply",
+      "hiring",
+      "interview",
+      "resume"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e007",
+    "fingerprint": "32fba3055f578ded30f5aeae2a767ce2",
+    "subject": "RE: Partnership Proposal \u2014 Follow Up",
+    "sender": "partnerships@growthco.com",
+    "body_snippet": "Hi, I sent a partnership proposal last week but haven't heard back. We believe there is a great mutual opportunity here \u2014 our combined customer bases would be a perfect fit. Can we schedule a 30-minute call to discuss? Looking forward to connecting.",
+    "priority": "normal",
+    "category": "sales",
+    "intent": "follow_up",
+    "routing_action": "assign_sales",
+    "keywords": [
+      "partnership",
+      "re:",
+      "haven't heard",
+      "follow up"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e008",
+    "fingerprint": "b4b2d6c356f0e20fd214d5776171c5c8",
+    "subject": "Complaint: Terrible customer service experience",
+    "sender": "angry.customer@outlook.com",
+    "body_snippet": "I am extremely disappointed with the service I received. I waited 3 days for a response and the issue still isn't fixed. Your support team was rude and unhelpful. I am considering canceling my subscription and leaving a negative review on Trustpilot if this is not resolved TODAY.",
+    "priority": "high",
+    "category": "support",
+    "intent": "complaint",
+    "routing_action": "escalate",
+    "keywords": [
+      "complaint",
+      "help",
+      "disappointed",
+      "terrible",
+      "cancel"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e009",
+    "fingerprint": "1df9ed205d040221ee9b8b779aa3a2fe",
+    "subject": "Security Alert: Unusual login attempt detected",
+    "sender": "security@platform.com",
+    "body_snippet": "We detected an unusual login attempt on your account from IP 203.45.67.89 (Location: Unknown). If this was not you, please secure your account immediately by resetting your password and enabling 2FA. If this was you, no action is needed.",
+    "priority": "high",
+    "category": "support",
+    "intent": "request",
+    "routing_action": "assign_support",
+    "keywords": [
+      "alert",
+      "need",
+      "please",
+      "login",
+      "security"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e010",
+    "fingerprint": "47dee8e9425996e39e94d722b5e00995",
+    "subject": "You've won a $500 Amazon Gift Card! Claim Now",
+    "sender": "noreply@prize-winner-2026.xyz",
+    "body_snippet": "Congratulations! You have been selected as a winner of our $500 Amazon Gift Card giveaway. Click the link below to claim your prize within 24 hours. Click here: http://totally-legit-prizes.xyz/claim?id=12345",
+    "priority": "low",
+    "category": "spam",
+    "intent": "question",
+    "routing_action": "mark_spam",
+    "keywords": [
+      "winner",
+      "won",
+      "gift card",
+      "xyz",
+      "claim now",
+      "prize"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e011",
+    "fingerprint": "2ae91e500ed085e672729df16c6d7ae5",
+    "subject": "Q3 Budget Review \u2014 Action Required",
+    "sender": "cfo@mycompany.com",
+    "body_snippet": "Team, please review the attached Q3 budget spreadsheet and submit your department's adjustments by Friday EOD. We need to finalize numbers for the board presentation on Monday. Non-compliance will delay the approval process.",
+    "priority": "high",
+    "category": "finance",
+    "intent": "request",
+    "routing_action": "assign_finance",
+    "keywords": [
+      "need",
+      "please",
+      "budget",
+      "action required",
+      "required",
+      "submit"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e012",
+    "fingerprint": "19dc403f4f4c77180d2a8851cd76a633",
+    "subject": "Feature request: Dark mode for mobile app",
+    "sender": "loyal.user@email.com",
+    "body_snippet": "Hi support team! Love the product. One thing that would make a huge difference is dark mode on the mobile app. I use the app at night and the bright screen is quite uncomfortable. Would love to see this in a future update. Keep up the great work!",
+    "priority": "normal",
+    "category": "support",
+    "intent": "request",
+    "routing_action": "assign_support",
+    "keywords": [
+      "feature request",
+      "request"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e013",
+    "fingerprint": "429c190df8b4b147d3aedeb2dc875c62",
+    "subject": "Lunch tomorrow?",
+    "sender": "alice@personal.com",
+    "body_snippet": "Hey! Are you free for lunch tomorrow around 1pm? There's a new Thai place that opened downtown I've been wanting to try. Let me know!",
+    "priority": "urgent",
+    "category": "personal",
+    "intent": "question",
+    "routing_action": "flag_review",
+    "keywords": [
+      "?",
+      "down",
+      "lunch",
+      "hey"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e014",
+    "fingerprint": "1ce0bfb39fcc7f4ff1fb334a2f4ba1d7",
+    "subject": "Data breach notification \u2014 immediate action required",
+    "sender": "legal@compliance.com",
+    "body_snippet": "CONFIDENTIAL: We have identified a potential data breach affecting approximately 1,200 customer records. Per GDPR Article 33, we must notify the supervisory authority within 72 hours. Legal team, IT security, and executive leadership must convene immediately. This is time-critical.",
+    "priority": "urgent",
+    "category": "other",
+    "intent": "request",
+    "routing_action": "escalate",
+    "keywords": [
+      "breach",
+      "immediately",
+      "action required",
+      "required",
+      "critical",
+      "data breach"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "e015",
+    "fingerprint": "d5785d5d3e3fffec3710ceb91e508e3b",
+    "subject": "Employee satisfaction survey results",
+    "sender": "hr@mycompany.com",
+    "body_snippet": "Hi all, the results from the Q2 employee satisfaction survey are in. Overall score: 7.8/10 (+0.5 from Q1). Key insights and action items are in the attached report. HR will be scheduling team discussions next week. Thank you all for your participation.",
+    "priority": "normal",
+    "category": "hr",
+    "intent": "follow_up",
+    "routing_action": "assign_hr",
+    "keywords": [
+      "re:",
+      "survey",
+      "employee"
+    ],
+    "from_feedback": false
+  },
+  {
+    "email_id": "b34e4bd0-5657-40fc-aa01-2d7336724a2c",
+    "fingerprint": "9cffc9e57cef483b8a99537df9dcf61c",
+    "subject": "Urgent issue",
+    "sender": "user@example.com",
+    "body_snippet": "My server is down!",
+    "priority": "urgent",
+    "category": "other",
+    "intent": "info",
+    "routing_action": "escalate",
+    "keywords": [
+      "down",
+      "urgent"
+    ],
+    "from_feedback": false
+  }
+]

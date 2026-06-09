@@ -1,0 +1,159 @@
+[
+    {
+        "id": "e001",
+        "subject": "URGENT: Production server is down!",
+        "sender": "ops-team@techcorp.com",
+        "body": "Our production server has been unresponsive for the past 20 minutes. Customers are unable to access the platform. We need immediate assistance. Error logs show 503 on all endpoints. Please escalate to the on-call engineer immediately.",
+        "received_at": "2026-06-06T10:05:00",
+        "cc": [
+            "cto@techcorp.com"
+        ],
+        "attachments": [
+            "error_logs.txt"
+        ]
+    },
+    {
+        "id": "e002",
+        "subject": "Invoice #INV-2026-441 overdue",
+        "sender": "billing@vendor.com",
+        "body": "Dear Customer, this is a reminder that Invoice #INV-2026-441 for $4,850.00 is now 30 days overdue. Please process payment at your earliest convenience to avoid service interruption. Contact finance@vendor.com with any questions.",
+        "received_at": "2026-06-06T09:30:00",
+        "cc": [],
+        "attachments": [
+            "invoice_441.pdf"
+        ]
+    },
+    {
+        "id": "e003",
+        "subject": "Question about Enterprise pricing",
+        "sender": "john.smith@bigcompany.com",
+        "body": "Hi, I'm the VP of Engineering at BigCompany. We have around 500 employees and are evaluating your platform for company-wide adoption. Could you send over your Enterprise pricing deck and schedule a demo call this week? We are making a decision by end of month.",
+        "received_at": "2026-06-06T08:45:00",
+        "cc": [],
+        "attachments": []
+    },
+    {
+        "id": "e004",
+        "subject": "My account is locked and I can't login",
+        "sender": "user123@gmail.com",
+        "body": "I've been locked out of my account since yesterday. I tried the forgot password link but I'm not receiving the reset email. I have an important project deadline in 2 hours. Please help ASAP!",
+        "received_at": "2026-06-06T11:00:00",
+        "cc": [],
+        "attachments": []
+    },
+    {
+        "id": "e005",
+        "subject": "Weekly Newsletter: Top 10 Productivity Tips",
+        "sender": "newsletter@productivehq.com",
+        "body": "Good morning! Here are this week's top productivity tips for remote teams. 1. Use time-blocking. 2. Limit meetings to 30 mins. 3. Use async communication... Click here to read the full article on our blog. Unsubscribe | View in browser.",
+        "received_at": "2026-06-06T07:00:00",
+        "cc": [],
+        "attachments": []
+    },
+    {
+        "id": "e006",
+        "subject": "Application for Senior Software Engineer",
+        "sender": "jane.doe@email.com",
+        "body": "Dear Hiring Team, I am writing to apply for the Senior Software Engineer position posted on LinkedIn. I have 8 years of experience in Python and distributed systems. Please find my resume attached. I'm available for interviews starting next week.",
+        "received_at": "2026-06-06T10:30:00",
+        "cc": [],
+        "attachments": [
+            "jane_doe_resume.pdf"
+        ]
+    },
+    {
+        "id": "e007",
+        "subject": "RE: Partnership Proposal — Follow Up",
+        "sender": "partnerships@growthco.com",
+        "body": "Hi, I sent a partnership proposal last week but haven't heard back. We believe there is a great mutual opportunity here — our combined customer bases would be a perfect fit. Can we schedule a 30-minute call to discuss? Looking forward to connecting.",
+        "received_at": "2026-06-06T14:00:00",
+        "cc": [],
+        "attachments": []
+    },
+    {
+        "id": "e008",
+        "subject": "Complaint: Terrible customer service experience",
+        "sender": "angry.customer@outlook.com",
+        "body": "I am extremely disappointed with the service I received. I waited 3 days for a response and the issue still isn't fixed. Your support team was rude and unhelpful. I am considering canceling my subscription and leaving a negative review on Trustpilot if this is not resolved TODAY.",
+        "received_at": "2026-06-06T12:15:00",
+        "cc": [],
+        "attachments": []
+    },
+    {
+        "id": "e009",
+        "subject": "Security Alert: Unusual login attempt detected",
+        "sender": "security@platform.com",
+        "body": "We detected an unusual login attempt on your account from IP 203.45.67.89 (Location: Unknown). If this was not you, please secure your account immediately by resetting your password and enabling 2FA. If this was you, no action is needed.",
+        "received_at": "2026-06-06T13:00:00",
+        "cc": [],
+        "attachments": []
+    },
+    {
+        "id": "e010",
+        "subject": "You've won a $500 Amazon Gift Card! Claim Now",
+        "sender": "noreply@prize-winner-2026.xyz",
+        "body": "Congratulations! You have been selected as a winner of our $500 Amazon Gift Card giveaway. Click the link below to claim your prize within 24 hours. Click here: http://totally-legit-prizes.xyz/claim?id=12345",
+        "received_at": "2026-06-06T06:30:00",
+        "cc": [],
+        "attachments": []
+    },
+    {
+        "id": "e011",
+        "subject": "Q3 Budget Review — Action Required",
+        "sender": "cfo@mycompany.com",
+        "body": "Team, please review the attached Q3 budget spreadsheet and submit your department's adjustments by Friday EOD. We need to finalize numbers for the board presentation on Monday. Non-compliance will delay the approval process.",
+        "received_at": "2026-06-06T09:00:00",
+        "cc": [
+            "finance-team@mycompany.com"
+        ],
+        "attachments": [
+            "Q3_budget_draft.xlsx"
+        ]
+    },
+    {
+        "id": "e012",
+        "subject": "Feature request: Dark mode for mobile app",
+        "sender": "loyal.user@email.com",
+        "body": "Hi support team! Love the product. One thing that would make a huge difference is dark mode on the mobile app. I use the app at night and the bright screen is quite uncomfortable. Would love to see this in a future update. Keep up the great work!",
+        "received_at": "2026-06-06T15:30:00",
+        "cc": [],
+        "attachments": []
+    },
+    {
+        "id": "e013",
+        "subject": "Lunch tomorrow?",
+        "sender": "alice@personal.com",
+        "body": "Hey! Are you free for lunch tomorrow around 1pm? There's a new Thai place that opened downtown I've been wanting to try. Let me know!",
+        "received_at": "2026-06-06T17:00:00",
+        "cc": [],
+        "attachments": []
+    },
+    {
+        "id": "e014",
+        "subject": "Data breach notification — immediate action required",
+        "sender": "legal@compliance.com",
+        "body": "CONFIDENTIAL: We have identified a potential data breach affecting approximately 1,200 customer records. Per GDPR Article 33, we must notify the supervisory authority within 72 hours. Legal team, IT security, and executive leadership must convene immediately. This is time-critical.",
+        "received_at": "2026-06-06T11:45:00",
+        "cc": [
+            "ceo@company.com",
+            "legal@company.com",
+            "it-security@company.com"
+        ],
+        "attachments": [
+            "breach_report.pdf"
+        ]
+    },
+    {
+        "id": "e015",
+        "subject": "Employee satisfaction survey results",
+        "sender": "hr@mycompany.com",
+        "body": "Hi all, the results from the Q2 employee satisfaction survey are in. Overall score: 7.8/10 (+0.5 from Q1). Key insights and action items are in the attached report. HR will be scheduling team discussions next week. Thank you all for your participation.",
+        "received_at": "2026-06-06T16:00:00",
+        "cc": [
+            "all-staff@mycompany.com"
+        ],
+        "attachments": [
+            "survey_results_Q2.pdf"
+        ]
+    }
+]

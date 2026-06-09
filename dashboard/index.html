@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Email Triage Agent — Dashboard</title>
+  <meta name="description"
+    content="AI-powered email triage dashboard for intelligent prioritization, categorization, and routing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ── Sidebar ── -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">TriageAI</span>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active" id="nav-inbox" onclick="showView('inbox')">
+        <span class="nav-icon">📥</span> Inbox
+        <span class="badge" id="badge-inbox">0</span>
+      </a>
+      <a href="#" class="nav-item" id="nav-stats" onclick="showView('stats')">
+        <span class="nav-icon">📊</span> Analytics
+      </a>
+      <a href="#" class="nav-item" id="nav-memory" onclick="showView('memory')">
+        <span class="nav-icon">🧠</span> Memory
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="btn-primary" id="load-btn" onclick="loadEmails()">
+        <span>Load Emails</span>
+      </button>
+      <div class="api-status" id="api-status">
+        <span class="dot dot-offline"></span> Connecting…
+      </div>
+    </div>
+  </aside>
+
+  <!-- ── Main Layout ── -->
+  <div class="main-layout">
+
+    <!-- ── Header ── -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <h1 class="page-title" id="page-title">Inbox</h1>
+        <span class="subtitle" id="page-subtitle">AI-powered email triage</span>
+      </div>
+      <div class="topbar-right">
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="Search emails…" oninput="filterEmails()" />
+          <span class="search-icon">🔍</span>
+        </div>
+        <select id="priority-filter" onchange="filterEmails()">
+          <option value="">All Priorities</option>
+          <option value="urgent">🔴 Urgent</option>
+          <option value="high">🟠 High</option>
+          <option value="normal">🟡 Normal</option>
+          <option value="low">🟢 Low</option>
+        </select>
+        <select id="category-filter" onchange="filterEmails()">
+          <option value="">All Categories</option>
+          <option value="support">Support</option>
+          <option value="sales">Sales</option>
+          <option value="finance">Finance</option>
+          <option value="hr">HR</option>
+          <option value="spam">Spam</option>
+          <option value="personal">Personal</option>
+          <option value="newsletter">Newsletter</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+    </header>
+
+    <!-- ── Views ── -->
+    <div class="content-wrapper">
+
+      <!-- Inbox View -->
+      <div class="view" id="view-inbox">
+        <div class="email-pane">
+          <div class="email-list" id="email-list">
+            <div class="empty-state" id="empty-state">
+              <div class="empty-icon">📬</div>
+              <p>Click <strong>Load Emails</strong> to start triaging</p>
+            </div>
+          </div>
+        </div>
+        <div class="detail-pane" id="detail-pane">
+          <div class="detail-placeholder">
+            <div class="detail-icon">🤖</div>
+            <p>Select an email to see triage results</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats View -->
+      <div class="view hidden" id="view-stats">
+        <div class="stats-grid" id="stats-grid">
+          <div class="stats-placeholder">
+            <p>Load emails first to see analytics</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Memory View -->
+      <div class="view hidden" id="view-memory">
+        <div class="memory-panel" id="memory-panel">
+          <div class="stats-placeholder">
+            <p>Load emails first to see memory records</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── Toast ── -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ── Feedback Modal ── -->
+  <div class="modal-overlay hidden" id="modal-overlay">
+    <div class="modal" id="modal">
+      <div class="modal-header">
+        <h3>✏️ Correct Triage</h3>
+        <button class="modal-close" onclick="closeModal()">✕</button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="modal-email-id" />
+        <label>Priority
+          <select id="modal-priority">
+            <option value="">Keep current</option>
+            <option value="urgent">Urgent</option>
+            <option value="high">High</option>
+            <option value="normal">Normal</option>
+            <option value="low">Low</option>
+          </select>
+        </label>
+        <label>Category
+          <select id="modal-category">
+            <option value="">Keep current</option>
+            <option value="support">Support</option>
+            <option value="sales">Sales</option>
+            <option value="finance">Finance</option>
+            <option value="hr">HR</option>
+            <option value="spam">Spam</option>
+            <option value="personal">Personal</option>
+            <option value="newsletter">Newsletter</option>
+            <option value="other">Other</option>
+          </select>
+        </label>
+        <label>Notes
+          <textarea id="modal-notes" rows="3" placeholder="Optional correction notes…"></textarea>
+        </label>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-ghost" onclick="closeModal()">Cancel</button>
+        <button class="btn-primary" onclick="submitFeedback()">Submit Correction</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=2"></script>
+</body>
+
+</html>
